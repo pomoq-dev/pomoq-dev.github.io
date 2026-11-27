@@ -1,67 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Translator Instantaneous Above</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; margin: 40px auto; max-width: 800px; padding: 0 20px; color: #333; background-color: #fff; }
-        h1 { color: #111; font-size: 24px; border-bottom: 2px solid #0052cc; padding-bottom: 10px; margin-top: 0; }
-        h2 { color: #0052cc; font-size: 18px; margin-top: 30px; border-bottom: 1px solid #eaecef; padding-bottom: 5px; }
-        p, li { color: #4f566b; font-size: 15px; }
-        ul { padding-left: 20px; }
-        li { margin-bottom: 8px; }
-        .footer { margin-top: 40px; font-size: 13px; color: #6a737d; border-top: 1px solid #eaecef; padding-top: 20px; text-align: center; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Translator</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-    <h1>Privacy Policy for "Translator Instantaneous Above"</h1>
-    <p><strong>Last Updated:</strong> July 5, 2026</p>
-
-    <p>This Privacy Policy describes how the "Translator Instantaneous Above" Chrome Extension (hereinafter referred to as "the Extension", Chrome Web Store ID: <code>onoobljibieiajgglidjhmgnoakahnln</code>) handles, processes, and protects user data. We are deeply committed to ensuring your privacy and protecting any data processed during your use of the Extension.</p>
-
-    <h2>1. Data Minimization and Privacy Core</h2>
-    <p>The Extension operates strictly on the principle of data minimization. We do not collect, harvest, store, or sell your personal data, browsing history, or text inputs. All operations required to perform text translation happen in real-time and in-memory or are transmitted securely to authorized translation APIs strictly to fulfill your request.</p>
-
-    <h2>2. Types of Data Processed and Purpose</h2>
-    <p>To provide its core features (instant text translation, right-click translation, and automatic text detection), the Extension requests specific browser permissions. Below is a detailed breakdown of what data is processed and why:</p>
-    <ul>
-        <li><strong>User Content (Selected Text / Page Text):</strong> When you highlight text, use the right-click context menu, or request a translation via the popup, the Extension processes the selected text snippet to send it to the translation service. This data is handled strictly in-memory and is never saved or archived.</li>
-        <li><strong>Extension Storage (Local Settings):</strong> The Extension utilizes the browser's local storage API (<code>chrome.storage</code>) solely to remember your user preferences, such as your preferred target language and interface customizations. This data remains strictly on your local device and is never synced to external servers managed by us.</li>
-    </ul>
-
-    <h2>3. Third-Party Data Transmission</h2>
-    <p>To provide high-quality translations, the Extension securely transmits the text you request to translate to the <strong>Google Translate API</strong>. </p>
-    <ul>
-        <li>This transmission is strictly secured using industry-standard HTTPS encryption.</li>
-        <li>The third-party API provider processes the text solely to return the translated result or text-to-speech pronunciation data to your browser.</li>
-        <li>No personally identifiable information (such as your IP address, Google account details, or identity) is attached to these translation requests.</li>
-    </ul>
-
-    <h2>4. Google Chrome Web Store "Limited Use" Disclosure</h2>
-    <p>Our use of information received from Google APIs adheres to the <strong>Chrome Web Store User Data Policy</strong>, including the <strong>Limited Use</strong> requirements:</p>
-    <ol>
-        <li>We only use the data permissions to provide or improve the core user-facing features of the translation extension.</li>
-        <li>We do not transfer or sell user data to third parties, including ad networks, data brokers, or any commercial entities.</li>
-        <li>We do not use user data for targeting advertisements, building user profiles, or profiling behavior.</li>
-        <li>We do not utilize or analyze processed text inputs for credit scoring, lending, or any analytical purposes outside of immediate translation.</li>
-    </ol>
-
-    <h2>5. Data Security and Retention</h2>
-    <p>Because we do not run external servers to collect user inputs, there is no remote database where your data is stored. All communications between the Extension and translation endpoints are encrypted via SSL/TLS (HTTPS). Since no data is retained, there is no risk of data breaches on our end.</p>
-
-    <h2>6. Changes to This Privacy Policy</h2>
-    <p>We reserve the right to update this Privacy Policy to reflect changes in our Extension or updates to the Chrome Web Store Developer Policies. Any revisions will be published directly on this page with a revised "Last Updated" date.</p>
-
-    <h2>7. Contact Information</h2>
-    <p>If you have any questions, concerns, or feedback regarding this Privacy Policy or data processing within the Extension, please contact us at:</p>
-    <p><strong>Email:</strong> pomoq.dev@gmail.com</p>
-
-    <div class="footer">
-        <p>© 2026 pomoq-dev. All rights reserved.<br>
-        This extension is independent and not officially affiliated with Google Inc.</p>
+  <header>
+    <div class="wrap nav">
+      <a href="index.html" class="brand">Translator 4.0</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund.html">Refund Policy</a>
+      </nav>
     </div>
+  </header>
 
+  <main class="wrap">
+    <article class="legal">
+      <h1>Privacy Policy</h1>
+      <p class="muted">Last updated: November 27, 2026</p>
+      <p>This Privacy Policy applies to the <strong>Translator</strong> Chrome Extension (Chrome Web Store ID: <code>pnpdnibdembnnlaiibkeandepjajegoi</code>) and companion PoqDev translation extensions (including <code>onoobljibieiajgglidjhmgnoakahnln</code>), operated by <strong>Individual Entrepreneur Aleksei Matveev</strong>.</p>
+
+      <h2>1. Data Minimization &amp; What We Process</h2>
+      <ul>
+        <li><strong>Local Preferences:</strong> Target languages, theme, tooltip size, paused domains, saved vocabulary, and translation history are stored locally in your browser via <code>chrome.storage.local</code>.</li>
+        <li><strong>On-Demand Translations Only:</strong> Only text you explicitly select, type for translation, or capture via Screenshot OCR is sent over HTTPS to fulfill your translation request (Google Translate API or Google Gemini API). We never collect or monitor your browsing history, and sensitive fields (passwords, credit cards, OTPs) are strictly excluded.</li>
+        <li><strong>Optional Google Sign-In:</strong> If you choose to sign in with Google to sync your Pro subscription or cloud vocabulary, we store your Google user ID, email address, display name, and subscription status.</li>
+      </ul>
+
+      <h2>2. Google Chrome Web Store "Limited Use" Disclosure</h2>
+      <p>Our use and transfer of information received from Google APIs adheres strictly to the <strong>Chrome Web Store User Data Policy</strong>, including the <strong>Limited Use</strong> requirements:</p>
+      <ul>
+        <li>We use permissions solely to provide and improve user-facing translation features.</li>
+        <li>We never sell or transfer user data to ad networks, data brokers, or third parties.</li>
+        <li>We never use user data for targeted advertising, profiling, or creditworthiness assessment.</li>
+      </ul>
+
+      <h2>3. Retention &amp; Payment Processing</h2>
+      <p>Translated text snippets and OCR regions are processed transiently in memory. Payments and tax compliance are handled by <strong>Paddle.com</strong> as our Merchant of Record; we never see or store your payment card details.</p>
+
+      <h2>4. Data Deletion &amp; Contact</h2>
+      <p>You can permanently delete your account and all synced/local data in 1 click via <strong>Extension Settings → Account → Delete account &amp; data</strong>, or by contacting us at <a href="mailto:pomoq.dev@gmail.com">pomoq.dev@gmail.com</a>.</p>
+    </article>
+  </main>
 </body>
 </html>
